@@ -1,0 +1,122 @@
+/* Custom CSS for the KPSC website */
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Top bar with contact info */
+.top-bar {
+    background-color: #d11e29;
+    color: #fff;
+    font-size: 0.85rem;
+    padding: 5px 0;
+}
+
+.top-bar .language-search .form-control {
+    border: 1px solid #fff;
+    background-color: transparent;
+    color: #fff;
+}
+
+.top-bar .language-search .form-control::placeholder {
+    color: #fff;
+}
+
+.top-bar .language-search .btn {
+    color: #d11e29;
+}
+
+/* Main Header/Navbar */
+.main-header {
+    background: #d11e29 url('https://i.ibb.co/3s1k3wD/pattern.png') repeat;
+    color: #fff;
+    padding: 10px 0;
+}
+
+.main-header h5 {
+    font-weight: bold;
+}
+
+.main-header .nav-link {
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.main-header .nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Main Content Area */
+.main-content {
+    background: #d11e29 url('https://i.ibb.co/3s1k3wD/pattern.png') repeat;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Image container with text overlay */
+.image-container {
+    position: relative;
+}
+
+.image-container .image-text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #333;
+    padding: 5px 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1.2;
+}
+
+/* Button Grid Cards */
+.card {
+    background-color: #fff;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card i {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 0.85rem;
+    line-height: 1.2;
+}
+
+/* Card Colors - based on the screenshot */
+.card-color-1 { background-color: #6fb913; }
+.card-color-2 { background-color: #7146e4; }
+.card-color-3 { background-color: #3b91ec; }
+.card-color-4 { background-color: #e56d35; }
+.card-color-5 { background-color: #926d2e; }
+.card-color-6 { background-color: #37b77f; }
+.card-color-7 { background-color: #2e6d92; }
+.card-color-8 { background-color: #922e4d; }
+.card-color-9 { background-color: #9453c5; }
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .main-nav {
+        display: none;
+    }
+}

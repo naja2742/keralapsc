@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSC Multi-Item Slider</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .carousel-item img {
+      display: block;
+      margin: 0 auto;
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+    .carousel-inner {
+      padding: 20px 0;
+    }
+    .carousel-item .d-flex {
+  gap: 5px; /* custom gap in px */
+}
+
+  </style>
+</head>
+<body>
+
+<div class="container mt-5">
+  <div id="multiCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="d-flex justify-content-center ">
+          <img src="answerkey-online-exam.jpg" alt="" style="width:150px;">
+          <img src="answerkey-omr-exam.jpg" alt="" style="width:150px;">
+          <img src="tender.jpg" alt="" style="width:150px;">
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="rti_0.jpg" alt="" style="width:150px;">
+          <img src="psc-bulletin.jpg" alt="" style="width:150px;">
+          <img src="rotation.jpg" alt="" style="width:150px;">
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <img src="photogallery.jpg" alt="" style="width:150px;">
+          <img src="facebook.jpg" alt="" style="width:150px;">
+          <img src="syllabus.jpg" alt="" style="width:150px;">
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#multiCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#multiCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

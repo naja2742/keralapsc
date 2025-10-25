@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KPSC Navbar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .navbar {
+      background-color: #c4452f; /* red background */
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 600;
+      margin-left: 15px;
+      text-transform: uppercase;
+    }
+    .navbar-nav .nav-link:hover {
+      text-decoration: underline;
+    }
+    .navbar-brand h5 {
+      font-size: 1rem;
+      margin: 0;
+      line-height: 1.2;
+    }
+    .navbar-brand small {
+      font-size: 0.85rem;
+    }
+    .navbar-brand img {
+      height: 70px;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <!-- Left Side Logo + Text -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo.png" alt="Logo">
+      <div>
+        <h5 class="text-white fw-bold">KERALA PUBLIC <br>SERVICE COMMISSION</h5>
+        <small class="text-white">കേരള പബ്ലിക് സർവീസ് കമ്മീഷൻ</small>
+      </div>
+    </a>
+
+    <!-- Toggler (for mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Right Side Menu -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Downloads</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Recruitment</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Results</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Must Know</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
